@@ -6,15 +6,14 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		49B8B64430B52D7500A37860 /* .swiftlint.yml in Resources */ = {isa = PBXBuildFile; fileRef = 49B8B64330B52D7500A37860 /* .swiftlint.yml */; };
+		49BD2D2F30AEF04700BF5326 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 49BD2D2E30AEF04700BF5326 /* Alamofire */; };
+		49BD2D3230AEF05B00BF5326 /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = 49BD2D3130AEF05B00BF5326 /* Swinject */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		4986E34030AE919000623157 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 4986E32A30AE918E00623157 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 4986E33130AE918E00623157;
-			remoteInfo = WisataID;
-		};
-		4986E34A30AE919000623157 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 4986E32A30AE918E00623157 /* Project object */;
 			proxyType = 1;
@@ -26,7 +25,7 @@
 /* Begin PBXFileReference section */
 		4986E33230AE918E00623157 /* WisataID.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WisataID.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4986E33F30AE919000623157 /* WisataIDTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WisataIDTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		4986E34930AE919000623157 /* WisataIDUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WisataIDUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		49B8B64330B52D7500A37860 /* .swiftlint.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = .swiftlint.yml; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,25 +39,17 @@
 			path = WisataIDTests;
 			sourceTree = "<group>";
 		};
-		4986E34C30AE919000623157 /* WisataIDUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = WisataIDUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		4986E32F30AE918E00623157 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				49BD2D2F30AEF04700BF5326 /* Alamofire in Frameworks */,
+				49BD2D3230AEF05B00BF5326 /* Swinject in Frameworks */,
 			);
 		};
 		4986E33C30AE919000623157 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			files = (
-			);
-		};
-		4986E34630AE919000623157 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
 			);
@@ -69,9 +60,9 @@
 		4986E32930AE918E00623157 = {
 			isa = PBXGroup;
 			children = (
+				49B8B64330B52D7500A37860 /* .swiftlint.yml */,
 				4986E33430AE918E00623157 /* WisataID */,
 				4986E34230AE919000623157 /* WisataIDTests */,
-				4986E34C30AE919000623157 /* WisataIDUITests */,
 				4986E33330AE918E00623157 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -81,7 +72,6 @@
 			children = (
 				4986E33230AE918E00623157 /* WisataID.app */,
 				4986E33F30AE919000623157 /* WisataIDTests.xctest */,
-				4986E34930AE919000623157 /* WisataIDUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -94,6 +84,7 @@
 			buildConfigurationList = 4986E35130AE919000623157 /* Build configuration list for PBXNativeTarget "WisataID" */;
 			buildPhases = (
 				4986E32E30AE918E00623157 /* Sources */,
+				49B8B64530B52E1C00A37860 /* SwiftLint */,
 				4986E32F30AE918E00623157 /* Frameworks */,
 				4986E33030AE918E00623157 /* Resources */,
 			);
@@ -103,6 +94,10 @@
 				4986E33430AE918E00623157 /* WisataID */,
 			);
 			name = WisataID;
+			packageProductDependencies = (
+				49BD2D2E30AEF04700BF5326 /* Alamofire */,
+				49BD2D3130AEF05B00BF5326 /* Swinject */,
+			);
 			productName = WisataID;
 			productReference = 4986E33230AE918E00623157 /* WisataID.app */;
 			productType = "com.apple.product-type.application";
@@ -128,27 +123,6 @@
 			productReference = 4986E33F30AE919000623157 /* WisataIDTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		4986E34830AE919000623157 /* WisataIDUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 4986E35730AE919000623157 /* Build configuration list for PBXNativeTarget "WisataIDUITests" */;
-			buildPhases = (
-				4986E34530AE919000623157 /* Sources */,
-				4986E34630AE919000623157 /* Frameworks */,
-				4986E34730AE919000623157 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				4986E34B30AE919000623157 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				4986E34C30AE919000623157 /* WisataIDUITests */,
-			);
-			name = WisataIDUITests;
-			productName = WisataIDUITests;
-			productReference = 4986E34930AE919000623157 /* WisataIDUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -166,10 +140,6 @@
 						CreatedOnToolsVersion = 27.1;
 						TestTargetID = 4986E33130AE918E00623157;
 					};
-					4986E34830AE919000623157 = {
-						CreatedOnToolsVersion = 27.1;
-						TestTargetID = 4986E33130AE918E00623157;
-					};
 				};
 			};
 			buildConfigurationList = 4986E32D30AE918E00623157 /* Build configuration list for PBXProject "WisataID" */;
@@ -181,6 +151,10 @@
 			);
 			mainGroup = 4986E32930AE918E00623157;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				49BD2D2D30AEF04700BF5326 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				49BD2D3030AEF05B00BF5326 /* XCRemoteSwiftPackageReference "Swinject" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4986E33330AE918E00623157 /* Products */;
 			projectDirPath = "";
@@ -188,7 +162,6 @@
 			targets = (
 				4986E33130AE918E00623157 /* WisataID */,
 				4986E33E30AE919000623157 /* WisataIDTests */,
-				4986E34830AE919000623157 /* WisataIDUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -197,6 +170,7 @@
 		4986E33030AE918E00623157 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				49B8B64430B52D7500A37860 /* .swiftlint.yml in Resources */,
 			);
 		};
 		4986E33D30AE919000623157 /* Resources */ = {
@@ -204,12 +178,34 @@
 			files = (
 			);
 		};
-		4986E34730AE919000623157 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			files = (
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		49B8B64530B52E1C00A37860 /* SwiftLint */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			name = SwiftLint;
+			shellPath = /bin/sh;
+			shellScript = (
+				"",
+				"export PATH=\"/opt/homebrew/bin:$PATH\"",
+				"",
+				"if command -v swiftlint >/dev/null 2>&1; then",
+				"",
+				"    echo \"Running SwiftLint...\"",
+				"",
+				"    swiftlint lint \\",
+				"        --config \"$SRCROOT/.swiftlint.yml\"",
+				"",
+				"else",
+				"",
+				"    echo \"warning: SwiftLint is not installed.\"",
+				"",
+				"fi",
+				"",
 			);
 		};
-/* End PBXResourcesBuildPhase section */
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		4986E32E30AE918E00623157 /* Sources */ = {
@@ -222,11 +218,6 @@
 			files = (
 			);
 		};
-		4986E34530AE919000623157 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			files = (
-			);
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -234,11 +225,6 @@
 			isa = PBXTargetDependency;
 			target = 4986E33130AE918E00623157 /* WisataID */;
 			targetProxy = 4986E34030AE919000623157 /* PBXContainerItemProxy */;
-		};
-		4986E34B30AE919000623157 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 4986E33130AE918E00623157 /* WisataID */;
-			targetProxy = 4986E34A30AE919000623157 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -280,7 +266,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -302,6 +288,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
@@ -343,7 +330,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -358,6 +345,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -385,7 +373,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -416,7 +404,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -466,44 +454,6 @@
 			};
 			name = Release;
 		};
-		4986E35830AE919000623157 /* Debug configuration for PBXNativeTarget "WisataIDUITests" */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.alicea.WisataIDUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = WisataID;
-			};
-			name = Debug;
-		};
-		4986E35930AE919000623157 /* Release configuration for PBXNativeTarget "WisataIDUITests" */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.alicea.WisataIDUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = WisataID;
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -531,15 +481,39 @@
 			);
 			defaultConfigurationName = Release;
 		};
-		4986E35730AE919000623157 /* Build configuration list for PBXNativeTarget "WisataIDUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				4986E35830AE919000623157 /* Debug configuration for PBXNativeTarget "WisataIDUITests" */,
-				4986E35930AE919000623157 /* Release configuration for PBXNativeTarget "WisataIDUITests" */,
-			);
-			defaultConfigurationName = Release;
-		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		49BD2D2D30AEF04700BF5326 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.12.2;
+			};
+		};
+		49BD2D3030AEF05B00BF5326 /* XCRemoteSwiftPackageReference "Swinject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swinject/Swinject.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		49BD2D2E30AEF04700BF5326 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BD2D2D30AEF04700BF5326 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		49BD2D3130AEF05B00BF5326 /* Swinject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BD2D3030AEF05B00BF5326 /* XCRemoteSwiftPackageReference "Swinject" */;
+			productName = Swinject;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4986E32A30AE918E00623157 /* Project object */;
 	validationLevel = 1;

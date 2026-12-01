@@ -1,0 +1,109 @@
+.
+├── project-structure.txt
+├── WisataID
+│   ├── App
+│   │   ├── ContentView.swift
+│   │   ├── Router
+│   │   │   └── AppRouter.swift
+│   │   └── WisataIDApp.swift
+│   ├── Assets.xcassets
+│   │   ├── AccentColor.colorset
+│   │   │   └── Contents.json
+│   │   ├── AppIcon.appiconset
+│   │   │   └── Contents.json
+│   │   ├── backgroundColor.colorset
+│   │   │   └── Contents.json
+│   │   ├── Contents.json
+│   │   ├── DarkGreen.colorset
+│   │   │   └── Contents.json
+│   │   ├── LightGreen.colorset
+│   │   │   └── Contents.json
+│   │   ├── MediumGreen.colorset
+│   │   │   └── Contents.json
+│   │   └── Profile.imageset
+│   │       ├── aisha.jpeg
+│   │       └── Contents.json
+│   ├── Core
+│   │   ├── Data
+│   │   │   ├── Local
+│   │   │   ├── Remote
+│   │   │   └── Repository
+│   │   ├── DI
+│   │   │   ├── Injection.swift
+│   │   │   └── PresenterFactory.swift
+│   │   ├── Domain
+│   │   │   ├── Model
+│   │   │   ├── Repository
+│   │   │   └── UseCase
+│   │   └── Utils
+│   │       ├── Mapper
+│   │       └── Network
+│   ├── Module
+│   │   ├── About
+│   │   │   └── View
+│   │   ├── Common
+│   │   │   └── DestinationComponents.swift
+│   │   ├── Detail
+│   │   │   ├── Presenter
+│   │   │   └── View
+│   │   ├── Favorite
+│   │   │   ├── Presenter
+│   │   │   └── View
+│   │   └── Home
+│   │       ├── Presenter
+│   │       └── View
+│   └── Preview
+│       ├── PreviewDetailUseCase.swift
+│       ├── PreviewFavoriteUseCase.swift
+│       ├── PreviewHomeUseCase.swift
+│       └── PreviewSearchUseCase.swift
+├── WisataID — Application UI Mockups.png
+├── WisataID.xcodeproj
+│   ├── project.pbxproj
+│   ├── project.xcworkspace
+│   │   ├── contents.xcworkspacedata
+│   │   ├── xcshareddata
+│   │   │   └── swiftpm
+│   │   └── xcuserdata
+│   │       └── ais.xcuserdatad
+│   ├── xcshareddata
+│   │   └── xcschemes
+│   │       └── WisataID.xcscheme
+│   └── xcuserdata
+│       └── ais.xcuserdatad
+│           ├── xcdebugger
+│           └── xcschemes
+└── WisataIDTests
+    ├── Data
+    │   └── RemoteDataSourceTests.swift
+    ├── Domain
+    │   ├── DetailInteractorTests.swift
+    │   ├── FavoriteInteractorTests.swift
+    │   ├── HomeInteractorTests.swift
+    │   └── SearchInteractorTests.swift
+    ├── Local
+    │   └── LocalDataSourceTests.swift
+    ├── Mock
+    │   ├── Data
+    │   │   ├── MockLocalDataSource.swift
+    │   │   ├── MockRemoteDataSource.swift
+    │   │   ├── MockURLProtocol.swift
+    │   │   └── TourismResponseMock.swift
+    │   └── Domain
+    │       ├── MockDetailUseCase.swift
+    │       ├── MockFavoriteRepository.swift
+    │       ├── MockFavoriteUseCase.swift
+    │       ├── MockHomeUseCase.swift
+    │       ├── MockSearchUseCase.swift
+    │       └── MockTourismRepository.swift
+    ├── Module
+    │   ├── DetailPresenterTests.swift
+    │   ├── FavoritePresenterTests.swift
+    │   └── HomePresenterTests.swift
+    ├── Network
+    │   └── APICallTests.swift
+    └── Repository
+        ├── FavoriteRepositoryImplTests.swift
+        └── TourismRepositoryImplTests.swift
+
+61 directories, 46 files
