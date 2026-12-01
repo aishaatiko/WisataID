@@ -26,10 +26,26 @@ jobs:
             -project WisataID.xcodeproj \
             -scheme WisataID
 
+      - name: List available simulators
+        run: |
+          xcrun simctl list devices available
+          xcodebuild -showdestinations \
+            -project WisataID.xcodeproj \
+            -scheme WisataID
+
       - name: Build and test
         run: |
+          DEVICE_ID=$(xcrun simctl list devices available | grep -m 1 -E 'iPhone.*\([A-F0-9-]{36}\)' | sed -E 's/.*\(([A-F0-9-]{36})\).*/\1/')
+
+          if [ -z "$DEVICE_ID" ]; then
+            echo "No available iPhone simulator found"
+            exit 1
+          fi
+
+          echo "Using simulator: $DEVICE_ID"
+
           xcodebuild test \
             -project WisataID.xcodeproj \
             -scheme WisataID \
-            -destination 'platform=iOS Simulator,name=iPhone 16' \
+            -destination "platform=iOS Simulator,id=$DEVICE_ID" \
             CODE_SIGNING_ALLOWED=NO
