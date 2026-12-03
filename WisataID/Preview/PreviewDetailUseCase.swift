@@ -6,6 +6,7 @@
 //
 
 import Combine
+import WisataIDCore
 
 struct PreviewDetailUseCase: DetailUseCase {
     func getDestination(id: Int) -> AnyPublisher<TourismModel, Error> {

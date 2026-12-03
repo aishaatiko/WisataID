@@ -3,6 +3,9 @@
 ├── WisataID
 │   ├── App
 │   │   ├── ContentView.swift
+│   │   ├── DI
+│   │   │   ├── Injection.swift
+│   │   │   └── PresenterFactory.swift
 │   │   ├── Router
 │   │   │   └── AppRouter.swift
 │   │   └── WisataIDApp.swift
@@ -23,35 +26,6 @@
 │   │   └── Profile.imageset
 │   │       ├── aisha.jpeg
 │   │       └── Contents.json
-│   ├── Core
-│   │   ├── Data
-│   │   │   ├── Local
-│   │   │   ├── Remote
-│   │   │   └── Repository
-│   │   ├── DI
-│   │   │   ├── Injection.swift
-│   │   │   └── PresenterFactory.swift
-│   │   ├── Domain
-│   │   │   ├── Model
-│   │   │   ├── Repository
-│   │   │   └── UseCase
-│   │   └── Utils
-│   │       ├── Mapper
-│   │       └── Network
-│   ├── Module
-│   │   ├── About
-│   │   │   └── View
-│   │   ├── Common
-│   │   │   └── DestinationComponents.swift
-│   │   ├── Detail
-│   │   │   ├── Presenter
-│   │   │   └── View
-│   │   ├── Favorite
-│   │   │   ├── Presenter
-│   │   │   └── View
-│   │   └── Home
-│   │       ├── Presenter
-│   │       └── View
 │   └── Preview
 │       ├── PreviewDetailUseCase.swift
 │       ├── PreviewFavoriteUseCase.swift
@@ -106,4 +80,4 @@
         ├── FavoriteRepositoryImplTests.swift
         └── TourismRepositoryImplTests.swift
 
-61 directories, 46 files
+36 directories, 45 files

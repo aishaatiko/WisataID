@@ -6,6 +6,7 @@
 //
 
 import Combine
+import WisataIDCore
 
 struct PreviewFavoriteUseCase: FavoriteUseCase {
     func getFavorites() -> AnyPublisher<[TourismModel], Error> {

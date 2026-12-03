@@ -5,6 +5,7 @@
 //  Created by ais on 24/11/26.
 //
 
+import Data
 @testable import WisataID
 import XCTest
 

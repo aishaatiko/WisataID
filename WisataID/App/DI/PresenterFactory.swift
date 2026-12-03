@@ -5,6 +5,9 @@
 //  Created by ais on 25/11/26.
 //
 
+import Detail
+import Favorite
+import Home
 import Swinject
 
 protocol PresenterFactory {

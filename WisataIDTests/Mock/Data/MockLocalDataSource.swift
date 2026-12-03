@@ -6,6 +6,7 @@
 //
 
 import Combine
+import Data
 @testable import WisataID
 
 final class MockLocalDataSource: LocalDataSourceProtocol {

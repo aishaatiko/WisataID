@@ -6,6 +6,8 @@
 //
 
 import Combine
+import Data
+import WisataIDCore
 @testable import WisataID
 import XCTest
 

@@ -5,8 +5,13 @@
 //  Created by ais on 19/11/26.
 //
 
+import Data
+import Detail
+import Favorite
+import Home
 import SwiftData
 import Swinject
+import WisataIDCore
 
 final class Injection {
     private static let container = Container()

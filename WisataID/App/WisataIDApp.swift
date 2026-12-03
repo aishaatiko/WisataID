@@ -5,6 +5,7 @@
 //  Created by ais on 19/11/26.
 //
 
+import Data
 import SwiftData
 import SwiftUI
 

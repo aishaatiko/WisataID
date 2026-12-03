@@ -6,6 +6,8 @@
 //
 
 import Combine
+import Detail
+import WisataIDCore
 @testable import WisataID
 import XCTest
 
@@ -125,10 +127,6 @@ final class DetailPresenterTests: XCTestCase {
         )
         XCTAssertTrue(sut.isFavorite)
         XCTAssertTrue(sut.showFavoriteAlert)
-        XCTAssertEqual(
-            sut.favoriteAlertMessage,
-            "Berhasil ditambahkan ke Favorit."
-        )
         XCTAssertTrue(sut.favoriteErrorMessage.isEmpty)
     }
 

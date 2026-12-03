@@ -7,6 +7,7 @@
 
 import Alamofire
 import Combine
+import Data
 @testable import WisataID
 import XCTest
 

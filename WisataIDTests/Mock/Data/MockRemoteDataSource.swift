@@ -6,9 +6,10 @@
 //
 
 import Combine
+import Data
 @testable import WisataID
 
-final class MockRemoteDataSource: RemoteDataSource {
+final class MockRemoteDataSource: RemoteDataSourceProtocol {
     var destinations: [TourismResponse] = []
     var destinationsError: Error?
 
@@ -20,7 +21,7 @@ final class MockRemoteDataSource: RemoteDataSource {
     var searchError: Error?
     var receivedSearchQuery: String?
 
-    override func getDestinations() -> AnyPublisher<[TourismResponse], Error> {
+    func getDestinations() -> AnyPublisher<[TourismResponse], Error> {
         if let destinationsError {
             return Fail(error: destinationsError)
                 .eraseToAnyPublisher()
@@ -31,7 +32,7 @@ final class MockRemoteDataSource: RemoteDataSource {
             .eraseToAnyPublisher()
     }
 
-    override func getDestination(id: Int) -> AnyPublisher<TourismResponse, Error> {
+    func getDestination(id: Int) -> AnyPublisher<TourismResponse, Error> {
         receivedDestinationID = id
 
         if let destinationError {
@@ -49,7 +50,7 @@ final class MockRemoteDataSource: RemoteDataSource {
             .eraseToAnyPublisher()
     }
 
-    override func searchDestinations(query: String) -> AnyPublisher<[TourismResponse], Error> {
+    func searchDestinations(query: String) -> AnyPublisher<[TourismResponse], Error> {
         receivedSearchQuery = query
 
         if let searchError {

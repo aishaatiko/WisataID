@@ -6,6 +6,8 @@
 //
 
 import Combine
+import Favorite
+import WisataIDCore
 @testable import WisataID
 import XCTest
 
