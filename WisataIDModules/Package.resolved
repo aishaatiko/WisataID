@@ -1,0 +1,24 @@
+{
+  "originHash" : "1c3396b67dd16208702d8d7213bb7a6bbffad0d620abe1802bb8bed13afcbef7",
+  "pins" : [
+    {
+      "identity" : "alamofire",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Alamofire/Alamofire.git",
+      "state" : {
+        "revision" : "bda9ed57d72988a3a2ada33d824583541f86eac6",
+        "version" : "5.12.2"
+      }
+    },
+    {
+      "identity" : "wisataidcore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/aishaatiko/WisataIDCore.git",
+      "state" : {
+        "revision" : "98d2f68b778d3f224a4a0888f2b300cee80d8aac",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
