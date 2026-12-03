@@ -8,11 +8,6 @@
 import Foundation
 import WisataIDCore
 
-//public struct TourismMapper: GenericMapper {
-//    public typealias Response = TourismResponse
-//    public typealias Entity = TourismEntity
-//    public typealias Domain = TourismModel
-
 public struct TourismMapper {
 
     static func mapTourismResponsesToEntities(

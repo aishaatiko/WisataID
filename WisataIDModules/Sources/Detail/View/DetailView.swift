@@ -277,14 +277,23 @@ public struct DetailView: View {
                 )
             ) {
                 if presenter.showDeleteConfirmation {
-                    Button("common_delete_button".localized, role: .destructive) {                        presenter.showDeleteConfirmation = false
+                    Button(
+                        "common_delete_button".localized,
+                        role: .destructive
+                    ) {
+                        presenter.showDeleteConfirmation = false
                         presenter.toggleFavorite()
                     }
 
-                    Button("common_cancel_button".localized, role: .cancel) {                        presenter.showDeleteConfirmation = false
+                    Button(
+                        "common_cancel_button".localized,
+                        role: .cancel
+                    ) {
+                        presenter.showDeleteConfirmation = false
                     }
                 } else {
-                    Button("common_ok_button".localized, role: .cancel) {                        presenter.showFavoriteAlert = false
+                    Button("common_ok_button".localized, role: .cancel) {
+                        presenter.showFavoriteAlert = false
                     }
                 }
             } message: {
