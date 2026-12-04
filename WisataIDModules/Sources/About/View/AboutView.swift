@@ -13,15 +13,18 @@ public struct AboutView: View {
     public init() {}
 
     public var body: some View {
-        VStack(alignment: .leading, spacing: 20) {
-            headerView()
-            profileView()
-            creatorView()
-            Spacer()
-            applicationInfoView()
+        ScrollView(.vertical, showsIndicators: false) {
+            VStack(alignment: .leading, spacing: 20) {
+                headerView()
+                profileView()
+                creatorView()
+                applicationInfoView()
+            }
+            .padding(.horizontal)
+            .padding(.top)
+            .padding(.bottom, 24)
+            .frame(maxWidth: .infinity, alignment: .leading)
         }
-        .padding(.horizontal)
-        .padding(.top)
         .toolbar(.hidden, for: .navigationBar)
     }
 

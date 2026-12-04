@@ -92,13 +92,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Developing the WisataID application is part of a learning journey in mastering iOS app development using Swift and SwiftUI.\\n\\nWisataID was created as part of the Dicoding iOS Developer Expert class submission. This application aims to introduce various tourist destinations in Indonesia and make it easier for users to discover interesting places to visit."
+            "value" : "Developing the WisataID application is part of a learning journey in mastering iOS app development using Swift and SwiftUI.\n\nWisataID was created as part of the Dicoding iOS Developer Expert class submission. This application aims to introduce various tourist destinations in Indonesia and make it easier for users to discover interesting places to visit."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pengembangan aplikasi WisataID menjadi salah satu proses pembelajaran dalam mendalami pengembangan aplikasi iOS menggunakan Swift dan SwiftUI.\\n\\nWisataID dibuat sebagai bagian dari submission kelas iOS Developer Expert Dicoding. Aplikasi ini bertujuan untuk memperkenalkan beragam destinasi wisata di Indonesia serta memudahkan pengguna dalam menemukan tempat menarik untuk dikunjungi."
+            "value" : "Pengembangan aplikasi WisataID menjadi salah satu proses pembelajaran dalam mendalami pengembangan aplikasi iOS menggunakan Swift dan SwiftUI.\n\nWisataID dibuat sebagai bagian dari submission kelas iOS Developer Expert Dicoding. Aplikasi ini bertujuan untuk memperkenalkan beragam destinasi wisata di Indonesia serta memudahkan pengguna dalam menemukan tempat menarik untuk dikunjungi."
           }
         }
       }

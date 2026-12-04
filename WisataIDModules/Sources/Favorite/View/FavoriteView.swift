@@ -42,6 +42,8 @@ public struct FavoriteView: View {
                         .foregroundColor(.gray)
             )
             .font(.caption)
+            .foregroundStyle(Color.darkGreen)
+            .submitLabel(.search)
         }
         .padding(10)
         .background(Color.lightGreen)
