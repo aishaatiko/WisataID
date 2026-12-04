@@ -35,7 +35,6 @@ let package = Package(
             name: "Data",
             dependencies: [
                 .product(name: "WisataIDCore", package: "WisataIDCore"),
-                "Common",
                 .product(name: "Alamofire", package: "Alamofire")
             ]
         ),
@@ -65,7 +64,6 @@ let package = Package(
         .target(
             name: "About",
             dependencies: [
-                .product(name: "WisataIDCore", package: "WisataIDCore"),
                 "Common"
             ]
         )
