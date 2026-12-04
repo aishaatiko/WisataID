@@ -60,3 +60,4 @@ reporter: xcode
 
 included:
   - WisataID
+  - WisataIDModules/Sources

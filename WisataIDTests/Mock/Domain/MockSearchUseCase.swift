@@ -6,6 +6,7 @@
 //
 
 import Combine
+import WisataIDCore
 @testable import WisataID
 
 final class MockSearchUseCase: SearchUseCase {

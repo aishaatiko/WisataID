@@ -6,6 +6,7 @@
 //
 
 import Combine
+import Data
 import SwiftData
 @testable import WisataID
 import XCTest

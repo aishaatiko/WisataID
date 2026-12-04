@@ -4,11 +4,12 @@
 //
 //  Created by ais on 20/11/26.
 //
+
+import Common
+import Detail
 import SwiftUI
 
-enum AppRoute: Hashable {
-    case detail(id: Int)
-
+extension AppRoute {
     @ViewBuilder
     func destination(using presenterFactory: PresenterFactory) -> some View {
         switch self {
@@ -19,26 +20,6 @@ enum AppRoute: Hashable {
             )
         }
     }
-}
-
-@Observable
-class AppRouter {
-    var homePath = NavigationPath()
-    var favoritePath = NavigationPath()
-
-    func navigate(to route: AppRoute, from tab: Tab) {
-        switch tab {
-        case .home:
-            homePath.append(route)
-        case .favorite:
-            favoritePath.append(route)
-        }
-    }
-}
-
-enum Tab {
-    case home
-    case favorite
 }
 
 struct AppNavigationModifier: ViewModifier {

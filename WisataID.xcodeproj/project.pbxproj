@@ -10,6 +10,27 @@
 		49B8B64430B52D7500A37860 /* .swiftlint.yml in Resources */ = {isa = PBXBuildFile; fileRef = 49B8B64330B52D7500A37860 /* .swiftlint.yml */; };
 		49BD2D2F30AEF04700BF5326 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 49BD2D2E30AEF04700BF5326 /* Alamofire */; };
 		49BD2D3230AEF05B00BF5326 /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = 49BD2D3130AEF05B00BF5326 /* Swinject */; };
+		49CC305C30BFEC53000B541F /* WisataIDCore in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC305B30BFEC53000B541F /* WisataIDCore */; };
+		49CC305F30BFEEC9000B541F /* WisataIDCore in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC305E30BFEEC9000B541F /* WisataIDCore */; };
+		49CC317630C0338A000B541F /* About in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317530C0338A000B541F /* About */; };
+		49CC317830C0338A000B541F /* Common in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317730C0338A000B541F /* Common */; };
+		49CC317A30C0338A000B541F /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317930C0338A000B541F /* Data */; };
+		49CC317C30C0338A000B541F /* Detail in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317B30C0338A000B541F /* Detail */; };
+		49CC317E30C0338A000B541F /* Favorite in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317D30C0338A000B541F /* Favorite */; };
+		49CC318030C0338A000B541F /* Home in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317F30C0338A000B541F /* Home */; };
+		49DF41D530C0F9550006F810 /* About in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41D430C0F9550006F810 /* About */; };
+		49DF41D730C0F9550006F810 /* Common in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41D630C0F9550006F810 /* Common */; };
+		49DF41D930C0F9550006F810 /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41D830C0F9550006F810 /* Data */; };
+		49DF41DB30C0F9550006F810 /* Detail in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41DA30C0F9550006F810 /* Detail */; };
+		49DF41DD30C0F9550006F810 /* Favorite in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41DC30C0F9550006F810 /* Favorite */; };
+		49DF41DF30C0F9550006F810 /* Home in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41DE30C0F9550006F810 /* Home */; };
+		49DF41E130C0F98C0006F810 /* About in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41E030C0F98C0006F810 /* About */; };
+		49DF41E330C0F98F0006F810 /* Common in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41E230C0F98F0006F810 /* Common */; };
+		49DF41E530C0F9910006F810 /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41E430C0F9910006F810 /* Data */; };
+		49DF41E730C0F9950006F810 /* Detail in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41E630C0F9950006F810 /* Detail */; };
+		49DF41E930C0F9990006F810 /* Favorite in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41E830C0F9990006F810 /* Favorite */; };
+		49DF41EB30C0F99C0006F810 /* Home in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41EA30C0F99C0006F810 /* Home */; };
+		49DF41ED30C0FDEA0006F810 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41EC30C0FDEA0006F810 /* Alamofire */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -28,9 +49,22 @@
 		49B8B64330B52D7500A37860 /* .swiftlint.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = .swiftlint.yml; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		49DF41EF30C10E490006F810 /* Exceptions for "WisataID" folder in "WisataID" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4986E33130AE918E00623157 /* WisataID */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4986E33430AE918E00623157 /* WisataID */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				49DF41EF30C10E490006F810 /* Exceptions for "WisataID" folder in "WisataID" target */,
+			);
 			path = WisataID;
 			sourceTree = "<group>";
 		};
@@ -45,13 +79,34 @@
 		4986E32F30AE918E00623157 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				49DF41DB30C0F9550006F810 /* Detail in Frameworks */,
+				49CC317E30C0338A000B541F /* Favorite in Frameworks */,
+				49CC317830C0338A000B541F /* Common in Frameworks */,
+				49DF41D930C0F9550006F810 /* Data in Frameworks */,
+				49CC317630C0338A000B541F /* About in Frameworks */,
+				49DF41D730C0F9550006F810 /* Common in Frameworks */,
+				49DF41DD30C0F9550006F810 /* Favorite in Frameworks */,
+				49CC317A30C0338A000B541F /* Data in Frameworks */,
+				49DF41DF30C0F9550006F810 /* Home in Frameworks */,
+				49DF41D530C0F9550006F810 /* About in Frameworks */,
 				49BD2D2F30AEF04700BF5326 /* Alamofire in Frameworks */,
 				49BD2D3230AEF05B00BF5326 /* Swinject in Frameworks */,
+				49CC305C30BFEC53000B541F /* WisataIDCore in Frameworks */,
+				49CC317C30C0338A000B541F /* Detail in Frameworks */,
+				49CC318030C0338A000B541F /* Home in Frameworks */,
 			);
 		};
 		4986E33C30AE919000623157 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				49DF41E730C0F9950006F810 /* Detail in Frameworks */,
+				49DF41ED30C0FDEA0006F810 /* Alamofire in Frameworks */,
+				49DF41E130C0F98C0006F810 /* About in Frameworks */,
+				49DF41E930C0F9990006F810 /* Favorite in Frameworks */,
+				49CC305F30BFEEC9000B541F /* WisataIDCore in Frameworks */,
+				49DF41E530C0F9910006F810 /* Data in Frameworks */,
+				49DF41E330C0F98F0006F810 /* Common in Frameworks */,
+				49DF41EB30C0F99C0006F810 /* Home in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -63,6 +118,7 @@
 				49B8B64330B52D7500A37860 /* .swiftlint.yml */,
 				4986E33430AE918E00623157 /* WisataID */,
 				4986E34230AE919000623157 /* WisataIDTests */,
+				49CC305D30BFEEC9000B541F /* Frameworks */,
 				4986E33330AE918E00623157 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -74,6 +130,13 @@
 				4986E33F30AE919000623157 /* WisataIDTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		49CC305D30BFEEC9000B541F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -97,6 +160,19 @@
 			packageProductDependencies = (
 				49BD2D2E30AEF04700BF5326 /* Alamofire */,
 				49BD2D3130AEF05B00BF5326 /* Swinject */,
+				49CC305B30BFEC53000B541F /* WisataIDCore */,
+				49CC317530C0338A000B541F /* About */,
+				49CC317730C0338A000B541F /* Common */,
+				49CC317930C0338A000B541F /* Data */,
+				49CC317B30C0338A000B541F /* Detail */,
+				49CC317D30C0338A000B541F /* Favorite */,
+				49CC317F30C0338A000B541F /* Home */,
+				49DF41D430C0F9550006F810 /* About */,
+				49DF41D630C0F9550006F810 /* Common */,
+				49DF41D830C0F9550006F810 /* Data */,
+				49DF41DA30C0F9550006F810 /* Detail */,
+				49DF41DC30C0F9550006F810 /* Favorite */,
+				49DF41DE30C0F9550006F810 /* Home */,
 			);
 			productName = WisataID;
 			productReference = 4986E33230AE918E00623157 /* WisataID.app */;
@@ -119,6 +195,16 @@
 				4986E34230AE919000623157 /* WisataIDTests */,
 			);
 			name = WisataIDTests;
+			packageProductDependencies = (
+				49CC305E30BFEEC9000B541F /* WisataIDCore */,
+				49DF41E030C0F98C0006F810 /* About */,
+				49DF41E230C0F98F0006F810 /* Common */,
+				49DF41E430C0F9910006F810 /* Data */,
+				49DF41E630C0F9950006F810 /* Detail */,
+				49DF41E830C0F9990006F810 /* Favorite */,
+				49DF41EA30C0F99C0006F810 /* Home */,
+				49DF41EC30C0FDEA0006F810 /* Alamofire */,
+			);
 			productName = WisataIDTests;
 			productReference = 4986E33F30AE919000623157 /* WisataIDTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -143,17 +229,19 @@
 				};
 			};
 			buildConfigurationList = 4986E32D30AE918E00623157 /* Build configuration list for PBXProject "WisataID" */;
-			developmentRegion = en;
+			developmentRegion = id;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
-				Base,
+				id,
 			);
 			mainGroup = 4986E32930AE918E00623157;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				49BD2D2D30AEF04700BF5326 /* XCRemoteSwiftPackageReference "Alamofire" */,
 				49BD2D3030AEF05B00BF5326 /* XCRemoteSwiftPackageReference "Swinject" */,
+				49CC305A30BFEC53000B541F /* XCRemoteSwiftPackageReference "WisataIDCore" */,
+				49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4986E33330AE918E00623157 /* Products */;
@@ -359,11 +447,13 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WisataID/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -390,11 +480,13 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WisataID/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -419,7 +511,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alicea.WisataIDTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -440,7 +532,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alicea.WisataIDTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -483,6 +575,13 @@
 		};
 /* End XCConfigurationList section */
 
+/* Begin XCLocalSwiftPackageReference section */
+		49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WisataIDModules;
+		};
+/* End XCLocalSwiftPackageReference section */
+
 /* Begin XCRemoteSwiftPackageReference section */
 		49BD2D2D30AEF04700BF5326 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -500,6 +599,14 @@
 				minimumVersion = 2.10.0;
 			};
 		};
+		49CC305A30BFEC53000B541F /* XCRemoteSwiftPackageReference "WisataIDCore" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/aishaatiko/WisataIDCore";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -512,6 +619,99 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 49BD2D3030AEF05B00BF5326 /* XCRemoteSwiftPackageReference "Swinject" */;
 			productName = Swinject;
+		};
+		49CC305B30BFEC53000B541F /* WisataIDCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49CC305A30BFEC53000B541F /* XCRemoteSwiftPackageReference "WisataIDCore" */;
+			productName = WisataIDCore;
+		};
+		49CC305E30BFEEC9000B541F /* WisataIDCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49CC305A30BFEC53000B541F /* XCRemoteSwiftPackageReference "WisataIDCore" */;
+			productName = WisataIDCore;
+		};
+		49CC317530C0338A000B541F /* About */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = About;
+		};
+		49CC317730C0338A000B541F /* Common */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Common;
+		};
+		49CC317930C0338A000B541F /* Data */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Data;
+		};
+		49CC317B30C0338A000B541F /* Detail */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Detail;
+		};
+		49CC317D30C0338A000B541F /* Favorite */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Favorite;
+		};
+		49CC317F30C0338A000B541F /* Home */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Home;
+		};
+		49DF41D430C0F9550006F810 /* About */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = About;
+		};
+		49DF41D630C0F9550006F810 /* Common */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Common;
+		};
+		49DF41D830C0F9550006F810 /* Data */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Data;
+		};
+		49DF41DA30C0F9550006F810 /* Detail */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Detail;
+		};
+		49DF41DC30C0F9550006F810 /* Favorite */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Favorite;
+		};
+		49DF41DE30C0F9550006F810 /* Home */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Home;
+		};
+		49DF41E030C0F98C0006F810 /* About */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = About;
+		};
+		49DF41E230C0F98F0006F810 /* Common */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Common;
+		};
+		49DF41E430C0F9910006F810 /* Data */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Data;
+		};
+		49DF41E630C0F9950006F810 /* Detail */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Detail;
+		};
+		49DF41E830C0F9990006F810 /* Favorite */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Favorite;
+		};
+		49DF41EA30C0F99C0006F810 /* Home */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Home;
+		};
+		49DF41EC30C0FDEA0006F810 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BD2D2D30AEF04700BF5326 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

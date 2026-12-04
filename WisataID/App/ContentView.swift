@@ -5,6 +5,10 @@
 //  Created by ais on 19/11/26.
 //
 
+import About
+import Common
+import Favorite
+import Home
 import SwiftUI
 
 struct ContentView: View {
@@ -27,7 +31,7 @@ struct ContentView: View {
                     .appNavigation(presenterFactory: presenterFactory)
             }
             .tabItem {
-                Label("Home", systemImage: "house")
+                Label("tab_home".localized, systemImage: "house")
             }
 
             NavigationStack(path: $router.favoritePath) {
@@ -35,14 +39,14 @@ struct ContentView: View {
                     .appNavigation(presenterFactory: presenterFactory)
             }
             .tabItem {
-                Label("Favorite", systemImage: "heart")
+                Label("tab_favorite".localized, systemImage: "heart")
             }
 
             NavigationStack {
                 AboutView()
             }
             .tabItem {
-                Label("About", systemImage: "person")
+                Label("tab_about".localized, systemImage: "person")
             }
         }
         .environment(router)

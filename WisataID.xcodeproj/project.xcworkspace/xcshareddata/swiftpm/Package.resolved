@@ -1,5 +1,5 @@
 {
-  "originHash" : "4a94d9602394b0d4519163351971b44c81dd6e91931c4f2c6af9f488d10e1a1f",
+  "originHash" : "ecc6a2535487b3cae59f544b0ef67621988bc7c73c60f1c469d5e29d7bafd438",
   "pins" : [
     {
       "identity" : "alamofire",
@@ -17,6 +17,15 @@
       "state" : {
         "revision" : "b685b549fe4d8ae265fc7a2f27d0789720425d69",
         "version" : "2.10.0"
+      }
+    },
+    {
+      "identity" : "wisataidcore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/aishaatiko/WisataIDCore",
+      "state" : {
+        "revision" : "98d2f68b778d3f224a4a0888f2b300cee80d8aac",
+        "version" : "1.0.0"
       }
     }
   ],
