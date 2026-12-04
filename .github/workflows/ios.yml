@@ -1,4 +1,3 @@
-
 name: iOS CI
 
 on:
@@ -22,6 +21,13 @@ jobs:
       - name: Check Xcode version
         run: xcodebuild -version
 
+      - name: Run SwiftLint
+        run: |
+          if ! which swiftlint >/dev/null; then
+            brew install swiftlint
+          fi
+          swiftlint lint --strict
+
       - name: Resolve dependencies
         run: |
           xcodebuild -resolvePackageDependencies \
@@ -35,7 +41,7 @@ jobs:
             -project WisataID.xcodeproj \
             -scheme WisataID
 
-      - name: Build and test
+      - name: Build and test with Code Coverage
         run: |
           DEVICE_ID=$(xcrun simctl list devices available | grep -m 1 -E 'iPhone.*\([A-F0-9-]{36}\)' | sed -E 's/.*\(([A-F0-9-]{36})\).*/\1/')
 
@@ -45,9 +51,30 @@ jobs:
           fi
 
           echo "Using simulator: $DEVICE_ID"
+          rm -rf TestResults.xcresult
 
           xcodebuild test \
             -project WisataID.xcodeproj \
             -scheme WisataID \
             -destination "platform=iOS Simulator,id=$DEVICE_ID" \
+            -enableCodeCoverage YES \
+            -resultBundlePath TestResults.xcresult \
             CODE_SIGNING_ALLOWED=NO
+
+      - name: Generate Code Coverage Report
+        if: always()
+        run: |
+          if [ -d "TestResults.xcresult" ]; then
+            echo "## Code Coverage Report" >> $GITHUB_STEP_SUMMARY
+            echo '```' >> $GITHUB_STEP_SUMMARY
+            xcrun xccov view --report --only-targets TestResults.xcresult | tee -a $GITHUB_STEP_SUMMARY
+            echo '```' >> $GITHUB_STEP_SUMMARY
+          fi
+
+      - name: Upload Test & Coverage Bundle
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: TestResults.xcresult
+          path: TestResults.xcresult
+          retention-days: 7
