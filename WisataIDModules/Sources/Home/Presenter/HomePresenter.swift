@@ -40,16 +40,21 @@ public class HomePresenter: ObservableObject {
     private func observeSearchText() {
         $searchText
             .dropFirst()
+            .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
             .removeDuplicates()
             .debounce(for: .milliseconds(500), scheduler: RunLoop.main)
-            .sink { [weak self] text in
+            .sink { [weak self] trimmedQuery in
                 guard let self else { return }
 
-                if text.isEmpty {
+                if trimmedQuery.isEmpty {
+                    self.requestCancellable?.cancel()
+                    self.activeRequestID = UUID()
                     self.searchResults = []
                     self.hasSearched = false
+                    self.errorMessage = ""
+                    self.loadingState = false
                 } else {
-                    self.searchDestinations(query: text)
+                    self.searchDestinations(query: trimmedQuery)
                 }
             }
             .store(in: &cancellables)
