@@ -7,17 +7,15 @@
 
 import Alamofire
 import Combine
-import Foundation
 
 public protocol RemoteDataSourceProtocol {
     func getDestinations() -> AnyPublisher<[TourismResponse], Error>
-
     func getDestination(id: Int) -> AnyPublisher<TourismResponse, Error>
-
     func searchDestinations(query: String) -> AnyPublisher<[TourismResponse], Error>
 }
 
 public class RemoteDataSource: RemoteDataSourceProtocol {
+
     private let session: Session
 
     public init(session: Session = AF) {
@@ -25,50 +23,48 @@ public class RemoteDataSource: RemoteDataSourceProtocol {
     }
 
     public func getDestinations() -> AnyPublisher<[TourismResponse], Error> {
-        return Future<[TourismResponse], Error> { completion in
-            self.session.request(Endpoints.Gets.destinations.url)
-                .validate()
-                .responseDecodable(of: TourismListResponse.self) { response in
-                    switch response.result {
-                    case .success(let value):
-                        completion(.success(value.places))
-                    case .failure(let error):
-                        completion(.failure(error))
-                    }
-                }
-        }
+        request(
+            Endpoint(path: "/list"),
+            as: TourismListResponse.self
+        )
+        .map(\.places)
         .eraseToAnyPublisher()
     }
 
     public func getDestination(id: Int) -> AnyPublisher<TourismResponse, Error> {
-        return Future<TourismResponse, Error> { completion in
-            self.session.request(Endpoints.Gets.detail(id: id).url)
-                .validate()
-                .responseDecodable(of: TourismDetailResponse.self) { response in
-                    switch response.result {
-                    case .success(let value):
-                        completion(.success(value.place))
-                    case .failure(let error):
-                        completion(.failure(error))
-                    }
-                }
-        }
+        request(
+            Endpoint(path: "/detail/\(id)"),
+            as: TourismDetailResponse.self
+        )
+        .map(\.place)
         .eraseToAnyPublisher()
     }
 
     public func searchDestinations(query: String) -> AnyPublisher<[TourismResponse], Error> {
-        return Future<[TourismResponse], Error> { completion in
-            self.session.request(Endpoints.Gets.search(query: query).url)
-                .validate()
-                .responseDecodable(of: TourismListResponse.self) { response in
-                    switch response.result {
-                    case .success(let value):
-                        completion(.success(value.places))
-                    case .failure(let error):
-                        completion(.failure(error))
-                    }
-                }
-        }
+        request(
+            Endpoint(
+                path: "/search",
+                parameters: ["q": query]
+            ),
+            as: TourismListResponse.self
+        )
+        .map(\.places)
+        .eraseToAnyPublisher()
+    }
+
+    private func request<T: Decodable>(
+        _ endpoint: Endpoint,
+        as type: T.Type
+    ) -> AnyPublisher<T, Error> {
+        session.request(
+            endpoint.url,
+            parameters: endpoint.parameters,
+            encoding: URLEncoding.default
+        )
+        .validate()
+        .publishDecodable(type: T.self)
+        .value()
+        .mapError { $0 as Error }
         .eraseToAnyPublisher()
     }
 }

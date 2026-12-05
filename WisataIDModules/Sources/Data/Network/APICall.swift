@@ -5,40 +5,26 @@
 //  Created by ais on 19/11/26.
 //
 
+import Alamofire
 import Foundation
 
 public struct API {
     public static let baseURL = "https://tourism-api.dicoding.dev"
 }
 
-public protocol Endpoint {
-    var url: String { get }
-}
+public struct Endpoint {
+    let path: String
+    let parameters: Parameters?
 
-public enum Endpoints {
+    public init(
+        path: String,
+        parameters: Parameters? = nil
+    ) {
+        self.path = path
+        self.parameters = parameters
+    }
 
-    public enum Gets: Endpoint {
-        case destinations
-        case detail(id: Int)
-        case search(query: String)
-
-        public var url: String {
-            switch self {
-            case .destinations:
-                return "\(API.baseURL)/list"
-
-            case .detail(let id):
-                return "\(API.baseURL)/detail/\(id)"
-
-            case .search(let query):
-                var components = URLComponents(
-                    string: "\(API.baseURL)/search"
-                )
-                components?.queryItems = [
-                    URLQueryItem(name: "q", value: query)
-                ]
-                return components?.url?.absoluteString ?? ""
-            }
-        }
+    var url: String {
+        API.baseURL + path
     }
 }
