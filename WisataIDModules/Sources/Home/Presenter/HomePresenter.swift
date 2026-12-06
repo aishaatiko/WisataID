@@ -66,7 +66,6 @@ public class HomePresenter: ObservableObject {
         activeRequestID = UUID()
         let requestID = activeRequestID
 
-        searchText = ""
         searchResults = []
         hasSearched = false
 
