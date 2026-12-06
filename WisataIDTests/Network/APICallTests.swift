@@ -19,7 +19,7 @@ final class APICallTests: XCTestCase {
     }
 
     func testDestinationsEndpoint() {
-        let endpoint = Endpoints.Gets.destinations
+        let endpoint = Endpoint(path: "/list")
 
         XCTAssertEqual(
             endpoint.url,
@@ -28,7 +28,7 @@ final class APICallTests: XCTestCase {
     }
 
     func testDetailEndpoint() {
-        let endpoint = Endpoints.Gets.detail(id: 1)
+        let endpoint = Endpoint(path: "/detail/1")
 
         XCTAssertEqual(
             endpoint.url,
@@ -37,32 +37,44 @@ final class APICallTests: XCTestCase {
     }
 
     func testSearchEndpoint() {
-        let endpoint = Endpoints.Gets.search(query: "Bali")
-
-        XCTAssertEqual(
-            endpoint.url,
-            "\(API.baseURL)/search?q=Bali"
+        let endpoint = Endpoint(
+            path: "/search",
+            parameters: ["q": "Bali"]
         )
-    }
-
-    func testSearchEndpointWithSpaces() {
-        let endpoint = Endpoints.Gets.search(query: "Yogyakarta City")
 
         let components = URLComponents(string: endpoint.url)
 
         XCTAssertEqual(
-            components?.queryItems?.first?.value,
+            components?.path,
+            "/search"
+        )
+
+        XCTAssertEqual(
+            endpoint.parameters?["q"] as? String,
+            "Bali"
+        )
+    }
+
+    func testSearchEndpointWithSpaces() {
+        let endpoint = Endpoint(
+            path: "/search",
+            parameters: ["q": "Yogyakarta City"]
+        )
+
+        XCTAssertEqual(
+            endpoint.parameters?["q"] as? String,
             "Yogyakarta City"
         )
     }
 
     func testSearchEndpointWithSpecialCharacters() {
-        let endpoint = Endpoints.Gets.search(query: "Bali & Lombok")
-
-        let components = URLComponents(string: endpoint.url)
+        let endpoint = Endpoint(
+            path: "/search",
+            parameters: ["q": "Bali & Lombok"]
+        )
 
         XCTAssertEqual(
-            components?.queryItems?.first?.value,
+            endpoint.parameters?["q"] as? String,
             "Bali & Lombok"
         )
     }

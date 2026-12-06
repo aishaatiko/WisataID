@@ -50,7 +50,7 @@ final class RemoteDataSourceTests: XCTestCase {
 
             XCTAssertEqual(
                 request.url?.absoluteString,
-                Endpoints.Gets.destinations.url
+                Endpoint(path: "/list").url
             )
 
             guard let response = HTTPURLResponse(
@@ -142,7 +142,7 @@ final class RemoteDataSourceTests: XCTestCase {
             }
             XCTAssertEqual(
                 request.url?.absoluteString,
-                Endpoints.Gets.detail(id: 1).url
+                Endpoint(path: "/detail/1").url
             )
 
             guard let response = HTTPURLResponse(

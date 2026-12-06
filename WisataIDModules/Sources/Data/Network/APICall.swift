@@ -13,8 +13,8 @@ public struct API {
 }
 
 public struct Endpoint {
-    let path: String
-    let parameters: Parameters?
+    public let path: String
+    public let parameters: Parameters?
 
     public init(
         path: String,
@@ -24,7 +24,7 @@ public struct Endpoint {
         self.parameters = parameters
     }
 
-    var url: String {
+    public var url: String {
         API.baseURL + path
     }
 }
