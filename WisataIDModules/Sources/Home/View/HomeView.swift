@@ -55,9 +55,7 @@ public struct HomeView: View {
     }
 
     private func destinationCard(_ destination: TourismModel) -> some View {
-        NavigationLink(
-            value: AppRoute.detail(id: destination.id)
-        ) {
+        NavigationLink(value: AppRoute.detail(id: destination.id)) {
             HStack(spacing: 12) {
                 DestinationImage(
                     image: destination.image,
