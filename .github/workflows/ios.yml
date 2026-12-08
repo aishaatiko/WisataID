@@ -12,7 +12,7 @@ on:
 
 jobs:
   build-and-test:
-    runs-on: xcode-27
+    runs-on: macos-latest
 
     steps:
       - name: Checkout repository
@@ -34,29 +34,14 @@ jobs:
             -project WisataID.xcodeproj \
             -scheme WisataID
 
-      - name: List available simulators
-        run: |
-          xcrun simctl list devices available
-          xcodebuild -showdestinations \
-            -project WisataID.xcodeproj \
-            -scheme WisataID
-
       - name: Build and test with Code Coverage
         run: |
-          DEVICE_ID=$(xcrun simctl list devices available | grep -m 1 -E 'iPhone.*\([A-F0-9-]{36}\)' | sed -E 's/.*\(([A-F0-9-]{36})\).*/\1/')
-
-          if [ -z "$DEVICE_ID" ]; then
-            echo "No available iPhone simulator found"
-            exit 1
-          fi
-
-          echo "Using simulator: $DEVICE_ID"
           rm -rf TestResults.xcresult
 
           xcodebuild test \
             -project WisataID.xcodeproj \
             -scheme WisataID \
-            -destination "platform=iOS Simulator,id=$DEVICE_ID" \
+            -destination "platform=iOS Simulator,name=iPhone 16" \
             -enableCodeCoverage YES \
             -resultBundlePath TestResults.xcresult \
             CODE_SIGNING_ALLOWED=NO
@@ -73,7 +58,7 @@ jobs:
 
       - name: Upload Test & Coverage Bundle
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: TestResults.xcresult
           path: TestResults.xcresult
