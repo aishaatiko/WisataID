@@ -5,6 +5,7 @@
 //  Created by ais on 19/11/26.
 //
 
+import Common
 import Data
 import SwiftData
 import SwiftUI
@@ -21,24 +22,25 @@ struct WisataIDApp: App {
 
 struct AppContainerView: View {
     @Environment(\.modelContext) private var context
-    @State private var presenterFactory: PresenterFactory?
+    @State private var viewFactory: ViewFactory?
 
     var body: some View {
         Group {
-            if let presenterFactory {
-                ContentView(presenterFactory: presenterFactory)
+            if let viewFactory {
+                ContentView(viewFactory: viewFactory)
             } else {
                 ProgressView()
             }
         }
         .onAppear {
+            guard viewFactory == nil else { return }
             Injection.initialize(context: context)
-            presenterFactory = Injection.resolve(PresenterFactory.self)
+            viewFactory = Injection.resolve(ViewFactory.self)
         }
     }
 }
 
 #Preview {
     AppContainerView()
-        .modelContainer(for: TourismEntity.self)
+        .modelContainer(for: TourismEntity.self, inMemory: true)
 }

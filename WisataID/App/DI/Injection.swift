@@ -5,6 +5,7 @@
 //  Created by ais on 19/11/26.
 //
 
+import Common
 import Data
 import Detail
 import Favorite
@@ -26,7 +27,7 @@ final class Injection {
         registerTourismDependencies()
         registerFavoriteDependencies()
         registerPresenters()
-        registerPresenterFactory()
+        registerViewFactory()
 
         isInitialized = true
     }
@@ -135,9 +136,9 @@ final class Injection {
         }
     }
 
-    private static func registerPresenterFactory() {
-        container.register(PresenterFactory.self) { resolver in
-            SwinjectPresenterFactory(resolver: resolver)
+    private static func registerViewFactory() {
+        container.register(ViewFactory.self) { resolver in
+            AppViewFactory(resolver: resolver)
         }
     }
 

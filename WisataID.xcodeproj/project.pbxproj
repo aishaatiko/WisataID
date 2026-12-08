@@ -7,29 +7,23 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		49A33C8A30C7ABC90021B36C /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33C8930C7ABC90021B36C /* Alamofire */; };
+		49A33CF430C7B07C0021B36C /* About in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33CF330C7B07C0021B36C /* About */; };
+		49A33CF630C7B07F0021B36C /* Common in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33CF530C7B07F0021B36C /* Common */; };
+		49A33CF830C7B0810021B36C /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33CF730C7B0810021B36C /* Data */; };
+		49A33CFA30C7B0840021B36C /* Detail in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33CF930C7B0840021B36C /* Detail */; };
+		49A33CFC30C7B0860021B36C /* Favorite in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33CFB30C7B0860021B36C /* Favorite */; };
+		49A33CFE30C7B0890021B36C /* Home in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33CFD30C7B0890021B36C /* Home */; };
+		49A33D0230C7B09B0021B36C /* Common in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33D0130C7B09B0021B36C /* Common */; };
+		49A33D0430C7B09F0021B36C /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33D0330C7B09F0021B36C /* Data */; };
+		49A33D0630C7B0A20021B36C /* Detail in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33D0530C7B0A20021B36C /* Detail */; };
+		49A33D0830C7B0A50021B36C /* Favorite in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33D0730C7B0A50021B36C /* Favorite */; };
+		49A33D0A30C7B0A80021B36C /* Home in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33D0930C7B0A80021B36C /* Home */; };
+		49A33D0C30C7B0B40021B36C /* About in Frameworks */ = {isa = PBXBuildFile; productRef = 49A33D0B30C7B0B40021B36C /* About */; };
 		49B8B64430B52D7500A37860 /* .swiftlint.yml in Resources */ = {isa = PBXBuildFile; fileRef = 49B8B64330B52D7500A37860 /* .swiftlint.yml */; };
-		49BD2D2F30AEF04700BF5326 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 49BD2D2E30AEF04700BF5326 /* Alamofire */; };
 		49BD2D3230AEF05B00BF5326 /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = 49BD2D3130AEF05B00BF5326 /* Swinject */; };
 		49CC305C30BFEC53000B541F /* WisataIDCore in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC305B30BFEC53000B541F /* WisataIDCore */; };
 		49CC305F30BFEEC9000B541F /* WisataIDCore in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC305E30BFEEC9000B541F /* WisataIDCore */; };
-		49CC317630C0338A000B541F /* About in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317530C0338A000B541F /* About */; };
-		49CC317830C0338A000B541F /* Common in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317730C0338A000B541F /* Common */; };
-		49CC317A30C0338A000B541F /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317930C0338A000B541F /* Data */; };
-		49CC317C30C0338A000B541F /* Detail in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317B30C0338A000B541F /* Detail */; };
-		49CC317E30C0338A000B541F /* Favorite in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317D30C0338A000B541F /* Favorite */; };
-		49CC318030C0338A000B541F /* Home in Frameworks */ = {isa = PBXBuildFile; productRef = 49CC317F30C0338A000B541F /* Home */; };
-		49DF41D530C0F9550006F810 /* About in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41D430C0F9550006F810 /* About */; };
-		49DF41D730C0F9550006F810 /* Common in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41D630C0F9550006F810 /* Common */; };
-		49DF41D930C0F9550006F810 /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41D830C0F9550006F810 /* Data */; };
-		49DF41DB30C0F9550006F810 /* Detail in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41DA30C0F9550006F810 /* Detail */; };
-		49DF41DD30C0F9550006F810 /* Favorite in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41DC30C0F9550006F810 /* Favorite */; };
-		49DF41DF30C0F9550006F810 /* Home in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41DE30C0F9550006F810 /* Home */; };
-		49DF41E130C0F98C0006F810 /* About in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41E030C0F98C0006F810 /* About */; };
-		49DF41E330C0F98F0006F810 /* Common in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41E230C0F98F0006F810 /* Common */; };
-		49DF41E530C0F9910006F810 /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41E430C0F9910006F810 /* Data */; };
-		49DF41E730C0F9950006F810 /* Detail in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41E630C0F9950006F810 /* Detail */; };
-		49DF41E930C0F9990006F810 /* Favorite in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41E830C0F9990006F810 /* Favorite */; };
-		49DF41EB30C0F99C0006F810 /* Home in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41EA30C0F99C0006F810 /* Home */; };
 		49DF41ED30C0FDEA0006F810 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 49DF41EC30C0FDEA0006F810 /* Alamofire */; };
 /* End PBXBuildFile section */
 
@@ -42,6 +36,25 @@
 			remoteInfo = WisataID;
 		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		49A33C7930C7AB7D0021B36C /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = Frameworks;
+			files = (
+			);
+			name = "Embed Frameworks";
+		};
+		49A33C8E30C7ABD70021B36C /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = Frameworks;
+			files = (
+			);
+			name = "Embed Frameworks";
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		4986E33230AE918E00623157 /* WisataID.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WisataID.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -79,34 +92,28 @@
 		4986E32F30AE918E00623157 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
-				49DF41DB30C0F9550006F810 /* Detail in Frameworks */,
-				49CC317E30C0338A000B541F /* Favorite in Frameworks */,
-				49CC317830C0338A000B541F /* Common in Frameworks */,
-				49DF41D930C0F9550006F810 /* Data in Frameworks */,
-				49CC317630C0338A000B541F /* About in Frameworks */,
-				49DF41D730C0F9550006F810 /* Common in Frameworks */,
-				49DF41DD30C0F9550006F810 /* Favorite in Frameworks */,
-				49CC317A30C0338A000B541F /* Data in Frameworks */,
-				49DF41DF30C0F9550006F810 /* Home in Frameworks */,
-				49DF41D530C0F9550006F810 /* About in Frameworks */,
-				49BD2D2F30AEF04700BF5326 /* Alamofire in Frameworks */,
+				49A33CFC30C7B0860021B36C /* Favorite in Frameworks */,
+				49A33CF630C7B07F0021B36C /* Common in Frameworks */,
+				49A33CF430C7B07C0021B36C /* About in Frameworks */,
+				49A33CF830C7B0810021B36C /* Data in Frameworks */,
+				49A33C8A30C7ABC90021B36C /* Alamofire in Frameworks */,
 				49BD2D3230AEF05B00BF5326 /* Swinject in Frameworks */,
 				49CC305C30BFEC53000B541F /* WisataIDCore in Frameworks */,
-				49CC317C30C0338A000B541F /* Detail in Frameworks */,
-				49CC318030C0338A000B541F /* Home in Frameworks */,
+				49A33CFA30C7B0840021B36C /* Detail in Frameworks */,
+				49A33CFE30C7B0890021B36C /* Home in Frameworks */,
 			);
 		};
 		4986E33C30AE919000623157 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
-				49DF41E730C0F9950006F810 /* Detail in Frameworks */,
+				49A33D0C30C7B0B40021B36C /* About in Frameworks */,
+				49A33D0630C7B0A20021B36C /* Detail in Frameworks */,
 				49DF41ED30C0FDEA0006F810 /* Alamofire in Frameworks */,
-				49DF41E130C0F98C0006F810 /* About in Frameworks */,
-				49DF41E930C0F9990006F810 /* Favorite in Frameworks */,
+				49A33D0430C7B09F0021B36C /* Data in Frameworks */,
 				49CC305F30BFEEC9000B541F /* WisataIDCore in Frameworks */,
-				49DF41E530C0F9910006F810 /* Data in Frameworks */,
-				49DF41E330C0F98F0006F810 /* Common in Frameworks */,
-				49DF41EB30C0F99C0006F810 /* Home in Frameworks */,
+				49A33D0A30C7B0A80021B36C /* Home in Frameworks */,
+				49A33D0230C7B09B0021B36C /* Common in Frameworks */,
+				49A33D0830C7B0A50021B36C /* Favorite in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -150,6 +157,7 @@
 				49B8B64530B52E1C00A37860 /* SwiftLint */,
 				4986E32F30AE918E00623157 /* Frameworks */,
 				4986E33030AE918E00623157 /* Resources */,
+				49A33C7930C7AB7D0021B36C /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -158,21 +166,15 @@
 			);
 			name = WisataID;
 			packageProductDependencies = (
-				49BD2D2E30AEF04700BF5326 /* Alamofire */,
 				49BD2D3130AEF05B00BF5326 /* Swinject */,
 				49CC305B30BFEC53000B541F /* WisataIDCore */,
-				49CC317530C0338A000B541F /* About */,
-				49CC317730C0338A000B541F /* Common */,
-				49CC317930C0338A000B541F /* Data */,
-				49CC317B30C0338A000B541F /* Detail */,
-				49CC317D30C0338A000B541F /* Favorite */,
-				49CC317F30C0338A000B541F /* Home */,
-				49DF41D430C0F9550006F810 /* About */,
-				49DF41D630C0F9550006F810 /* Common */,
-				49DF41D830C0F9550006F810 /* Data */,
-				49DF41DA30C0F9550006F810 /* Detail */,
-				49DF41DC30C0F9550006F810 /* Favorite */,
-				49DF41DE30C0F9550006F810 /* Home */,
+				49A33C8930C7ABC90021B36C /* Alamofire */,
+				49A33CF330C7B07C0021B36C /* About */,
+				49A33CF530C7B07F0021B36C /* Common */,
+				49A33CF730C7B0810021B36C /* Data */,
+				49A33CF930C7B0840021B36C /* Detail */,
+				49A33CFB30C7B0860021B36C /* Favorite */,
+				49A33CFD30C7B0890021B36C /* Home */,
 			);
 			productName = WisataID;
 			productReference = 4986E33230AE918E00623157 /* WisataID.app */;
@@ -185,6 +187,7 @@
 				4986E33B30AE919000623157 /* Sources */,
 				4986E33C30AE919000623157 /* Frameworks */,
 				4986E33D30AE919000623157 /* Resources */,
+				49A33C8E30C7ABD70021B36C /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -197,13 +200,13 @@
 			name = WisataIDTests;
 			packageProductDependencies = (
 				49CC305E30BFEEC9000B541F /* WisataIDCore */,
-				49DF41E030C0F98C0006F810 /* About */,
-				49DF41E230C0F98F0006F810 /* Common */,
-				49DF41E430C0F9910006F810 /* Data */,
-				49DF41E630C0F9950006F810 /* Detail */,
-				49DF41E830C0F9990006F810 /* Favorite */,
-				49DF41EA30C0F99C0006F810 /* Home */,
 				49DF41EC30C0FDEA0006F810 /* Alamofire */,
+				49A33D0130C7B09B0021B36C /* Common */,
+				49A33D0330C7B09F0021B36C /* Data */,
+				49A33D0530C7B0A20021B36C /* Detail */,
+				49A33D0730C7B0A50021B36C /* Favorite */,
+				49A33D0930C7B0A80021B36C /* Home */,
+				49A33D0B30C7B0B40021B36C /* About */,
 			);
 			productName = WisataIDTests;
 			productReference = 4986E33F30AE919000623157 /* WisataIDTests.xctest */;
@@ -610,10 +613,70 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		49BD2D2E30AEF04700BF5326 /* Alamofire */ = {
+		49A33C8930C7ABC90021B36C /* Alamofire */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 49BD2D2D30AEF04700BF5326 /* XCRemoteSwiftPackageReference "Alamofire" */;
 			productName = Alamofire;
+		};
+		49A33CF330C7B07C0021B36C /* About */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = About;
+		};
+		49A33CF530C7B07F0021B36C /* Common */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Common;
+		};
+		49A33CF730C7B0810021B36C /* Data */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Data;
+		};
+		49A33CF930C7B0840021B36C /* Detail */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Detail;
+		};
+		49A33CFB30C7B0860021B36C /* Favorite */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Favorite;
+		};
+		49A33CFD30C7B0890021B36C /* Home */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Home;
+		};
+		49A33D0130C7B09B0021B36C /* Common */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Common;
+		};
+		49A33D0330C7B09F0021B36C /* Data */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Data;
+		};
+		49A33D0530C7B0A20021B36C /* Detail */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Detail;
+		};
+		49A33D0730C7B0A50021B36C /* Favorite */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Favorite;
+		};
+		49A33D0930C7B0A80021B36C /* Home */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = Home;
+		};
+		49A33D0B30C7B0B40021B36C /* About */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
+			productName = About;
 		};
 		49BD2D3130AEF05B00BF5326 /* Swinject */ = {
 			isa = XCSwiftPackageProductDependency;
@@ -629,84 +692,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 49CC305A30BFEC53000B541F /* XCRemoteSwiftPackageReference "WisataIDCore" */;
 			productName = WisataIDCore;
-		};
-		49CC317530C0338A000B541F /* About */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = About;
-		};
-		49CC317730C0338A000B541F /* Common */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Common;
-		};
-		49CC317930C0338A000B541F /* Data */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Data;
-		};
-		49CC317B30C0338A000B541F /* Detail */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Detail;
-		};
-		49CC317D30C0338A000B541F /* Favorite */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Favorite;
-		};
-		49CC317F30C0338A000B541F /* Home */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Home;
-		};
-		49DF41D430C0F9550006F810 /* About */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = About;
-		};
-		49DF41D630C0F9550006F810 /* Common */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Common;
-		};
-		49DF41D830C0F9550006F810 /* Data */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Data;
-		};
-		49DF41DA30C0F9550006F810 /* Detail */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Detail;
-		};
-		49DF41DC30C0F9550006F810 /* Favorite */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Favorite;
-		};
-		49DF41DE30C0F9550006F810 /* Home */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Home;
-		};
-		49DF41E030C0F98C0006F810 /* About */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
-			productName = About;
-		};
-		49DF41E230C0F98F0006F810 /* Common */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
-			productName = Common;
-		};
-		49DF41E430C0F9910006F810 /* Data */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
-			productName = Data;
-		};
-		49DF41E630C0F9950006F810 /* Detail */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
-			productName = Detail;
-		};
-		49DF41E830C0F9990006F810 /* Favorite */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
-			productName = Favorite;
-		};
-		49DF41EA30C0F99C0006F810 /* Home */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 49DF41D330C0F9550006F810 /* XCLocalSwiftPackageReference "WisataIDModules" */;
-			productName = Home;
 		};
 		49DF41EC30C0FDEA0006F810 /* Alamofire */ = {
 			isa = XCSwiftPackageProductDependency;
