@@ -4,10 +4,16 @@
 //
 //  Created by ais on 02/12/26.
 //
+
 import SwiftUI
 
 public enum AppRoute: Hashable {
     case detail(id: Int)
+}
+
+public enum Tab {
+    case home
+    case favorite
 }
 
 @Observable
@@ -25,9 +31,4 @@ public class AppRouter {
             favoritePath.append(route)
         }
     }
-}
-
-public enum Tab {
-    case home
-    case favorite
 }
