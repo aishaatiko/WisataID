@@ -67,7 +67,7 @@ jobs:
           if [ -d "TestResults.xcresult" ]; then
             echo "## Code Coverage Report" >> $GITHUB_STEP_SUMMARY
             echo '```' >> $GITHUB_STEP_SUMMARY
-            xcrun xccov view --report --only-targets TestResults.xcresult | tee -a $GITHUB_STEP_SUMMARY
+            xcrun xccov view --report TestResults.xcresult | tee -a $GITHUB_STEP_SUMMARY
             echo '```' >> $GITHUB_STEP_SUMMARY
           fi
 
